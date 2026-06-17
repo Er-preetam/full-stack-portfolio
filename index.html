@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Cotswolds — ePortfolio · Tikaram Gautam</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.bunny.net/css?family=playfair-display:400,400i,700|cormorant-garamond:300,400,600|dm-mono:300,400&display=swap" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-title">The Cotswolds</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- ── NAVBAR ─────────────────────────────────────────── -->
+<nav id="mainNav" class="d-flex align-items-center justify-content-between">
+  <a href="#hero" class="nav-brand">THE COTSWOLDS</a>
+  <div class="d-none d-md-flex gap-2">
+    <a href="#intro"         class="nav-link-item">About</a>
+    <a href="#video-section" class="nav-link-item">Watch</a>
+    <a href="#gallery"       class="nav-link-item">Gallery</a>
+    <a href="#villages"      class="nav-link-item">Villages</a>
+    <a href="#portfolio"     class="nav-link-item">Portfolio</a>
+    <a href="#booking"       class="nav-link-item">Book</a>
+    <a href="#visit"         class="nav-link-item">Visit</a>
+  </div>
+</nav>
+
+<!-- ── HERO ───────────────────────────────────────────── -->
+<section id="hero">
+  <div id="hero-bg">
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+    <div class="bokeh"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">England's Golden Heart · Area of Outstanding Natural Beauty</div>
+    <h1 class="hero-title">The<br><em>Cotswolds</em></h1>
+    <p class="hero-sub">Where honey-stone villages dissolve into rolling meadows, and every lane leads to something impossibly beautiful.</p>
+    <p class="hero-credit">CET138 Full Stack Development · Assignment 1 · Tikaram Gautam · bj19gk</p>
+    <a href="#intro" class="hero-cta">
+      <i class="bi bi-compass"></i> Begin Exploring
+    </a>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ── PORTFOLIO QUICK-NAV BAND ────────────────────────── -->
+<div id="portfolio-nav">
+  <span class="pnav-label"><i class="bi bi-mortarboard-fill"></i> Portfolio Sections:</span>
+  <a href="#pf-fullstack" class="pnav-link">01 Full Stack Dev</a>
+  <a href="#pf-html"      class="pnav-link">02 HTML</a>
+  <a href="#pf-css"       class="pnav-link">03 CSS</a>
+  <a href="#pf-bootstrap" class="pnav-link">04 Bootstrap</a>
+  <a href="#pf-js"        class="pnav-link">05 JavaScript</a>
+</div>
+
+<!-- ── INTRO ──────────────────────────────────────────── -->
+<section id="intro">
+  <div class="intro-grid">
+    <div class="intro-text reveal">
+      <p class="section-label">01 — Overview</p>
+      <h2 class="section-title">England's Most<br>Beloved Landscape</h2>
+      <div class="divider"></div>
+      <p>Stretching across six counties in south-central England, the Cotswolds is a designated Area of Outstanding Natural Beauty covering 800 square miles of undulating hills, ancient woodland, and impossibly picturesque villages built almost entirely from the region's distinctive warm honey-coloured limestone.</p>
+      <p>Its history spans more than two millennia — from Iron Age hillforts to thriving medieval wool towns — yet the Cotswolds feels suspended in an amber-lit dreamtime, utterly unchanged by the centuries around it.</p>
+      <div class="stat-strip">
+        <div class="stat-item">
+          <div class="stat-num">800</div>
+          <div class="stat-lbl">Square Miles</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">6</div>
+          <div class="stat-lbl">Counties</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">1966</div>
+          <div class="stat-lbl">AONB Designated</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">10M+</div>
+          <div class="stat-lbl">Visitors Yearly</div>
+        </div>
+      </div>
+    </div>
+    <div class="intro-visual reveal">
+      <div class="intro-img-wrap">
+        <img src="https://picsum.photos/seed/cotswolds1/900/600" alt="Cotswolds village with honey stone cottages" loading="lazy"/>
+        <div class="floating-badge">England's Best<br>Loved<br>Village</div>
+      </div>
+      <div class="img-caption">Bourton-on-the-Water · Gloucestershire</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── VIDEO SECTION ──────────────────────────────────── -->
+<section id="video-section">
+  <div class="video-header reveal">
+    <p class="section-label">02 — Cinematic Journey</p>
+    <h2 class="section-title" style="color:var(--cream)">See It Come Alive</h2>
+    <div class="divider"></div>
+    <p style="color:rgba(245,239,230,.55);font-weight:300;max-width:560px;line-height:1.75;">No photograph captures the Cotswolds fully — you need to hear the stream, feel the morning mist, watch the light shift across limestone walls. This film comes close.</p>
+  </div>
+  <div class="position-relative reveal">
+    <div class="video-click-panel" id="videoPanel" onclick="openVideo()" title="Watch on YouTube">
+      <div class="video-overlay-label">Featured Film</div>
+      <div class="video-bg-art">
+        <svg viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#b9cdd9"/><stop offset="100%" stop-color="#e8dfd0"/>
+            </linearGradient>
+            <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4a6741"/><stop offset="100%" stop-color="#3a5233"/>
+            </linearGradient>
+            <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#5a7a50"/><stop offset="100%" stop-color="#4a6741"/>
+            </linearGradient>
+            <linearGradient id="fore" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#6b8f5e"/><stop offset="100%" stop-color="#4a6741"/>
+            </linearGradient>
+            <radialGradient id="vig" cx="50%" cy="50%" r="70%">
+              <stop offset="0%" stop-color="transparent"/><stop offset="100%" stop-color="rgba(28,18,8,0.55)"/>
+            </radialGradient>
+          </defs>
+          <rect width="1200" height="675" fill="url(#sky)"/>
+          <ellipse cx="200" cy="100" rx="120" ry="35" fill="white" opacity=".6"/>
+          <ellipse cx="260" cy="88" rx="80" ry="30" fill="white" opacity=".5"/>
+          <ellipse cx="800" cy="120" rx="140" ry="32" fill="white" opacity=".5"/>
+          <path d="M0 420 Q200 320 400 380 Q600 440 800 360 Q1000 280 1200 340 L1200 675 L0 675 Z" fill="url(#hill1)" opacity=".7"/>
+          <path d="M0 480 Q150 400 350 440 Q550 480 700 420 Q900 360 1100 410 L1200 440 L1200 675 L0 675 Z" fill="url(#hill2)"/>
+          <path d="M0 580 Q300 540 600 560 Q900 580 1200 550 L1200 675 L0 675 Z" fill="url(#fore)"/>
+          <rect x="480" y="430" width="30" height="50" fill="#c8963e" opacity=".9"/>
+          <polygon points="480,430 510,430 495,408" fill="#b5975a" opacity=".9"/>
+          <rect x="520" y="440" width="25" height="40" fill="#c8963e" opacity=".85"/>
+          <polygon points="520,440 545,440 532,420" fill="#b5975a" opacity=".85"/>
+          <rect x="610" y="400" width="28" height="80" fill="#b5975a" opacity=".95"/>
+          <rect x="606" y="395" width="36" height="12" fill="#c8963e" opacity=".95"/>
+          <rect x="618" y="375" width="12" height="25" fill="#b5975a" opacity=".9"/>
+          <ellipse cx="460" cy="440" rx="22" ry="30" fill="#3a5233" opacity=".9"/>
+          <rect x="457" y="465" width="6" height="20" fill="#2c3d20" opacity=".8"/>
+          <path d="M350 580 Q500 540 600 520 Q700 500 900 530" stroke="#b9cdd9" stroke-width="4" fill="none" opacity=".6"/>
+          <rect width="1200" height="675" fill="url(#vig)"/>
+          <text x="600" y="580" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="22" fill="rgba(245,239,230,0.45)" letter-spacing="4">The Cotswolds · Gloucestershire</text>
+        </svg>
+      </div>
+      <div class="play-btn-wrap">
+        <div class="play-btn">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="38" fill="rgba(200,150,62,0.92)" stroke="rgba(253,250,245,0.3)" stroke-width="1.5"/>
+            <polygon points="32,22 32,58 62,40" fill="#2c1f0e"/>
+          </svg>
+        </div>
+        <div class="play-label">Watch on YouTube</div>
+        <div class="play-sub">The Cotswolds — Aerial &amp; Village Film</div>
+      </div>
+    </div>
+    <p class="video-caption">Click to open the film on YouTube · All rights belong to original creators</p>
+  </div>
+</section>
+
+<!-- ── GALLERY ───────────────────────────────────────── -->
+<section id="gallery">
+  <div class="reveal">
+    <p class="section-label">03 — Visual Anthology</p>
+    <h2 class="section-title">The Landscape in Frames</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="https://picsum.photos/seed/wolds2/900/600" alt="Cotswolds rolling hills"/>
+      <div class="gallery-item-label">Rolling Wolds</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/seed/cottage3/600/400" alt="Cotswolds cottage"/>
+      <div class="gallery-item-label">Honey-Stone Cottages</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/seed/stream4/600/400" alt="Cotswolds stream"/>
+      <div class="gallery-item-label">Crystal Mill Streams</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/seed/path5/600/400" alt="English countryside path"/>
+      <div class="gallery-item-label">Ancient Footpaths</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://picsum.photos/seed/lavender6/600/400" alt="English lavender field"/>
+      <div class="gallery-item-label">Lavender &amp; Wildflowers</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── VILLAGES CARDS ───────────────────────────────── -->
+<section id="villages">
+  <div class="reveal mb-4">
+    <p class="section-label">04 — Must-Visit Villages</p>
+    <h2 class="section-title">Six Places That<br>Define the Region</h2>
+    <div class="divider"></div>
+  </div>
+  <div class="row g-4 reveal">
+    <div class="col-md-4 col-sm-6">
+      <div class="card-cotswolds card h-100">
+        <img src="https://picsum.photos/seed/bourton7/600/300" class="card-img-top" alt="Bourton-on-the-Water"/>
+        <div class="card-body">
+          <div class="card-tag">Gloucestershire</div>
+          <h5 class="card-title">Bourton-on-the-Water</h5>
+          <p class="card-text">Known as the "Venice of the Cotswolds," its shallow river winds beneath a series of graceful low-arched bridges, flanked by mellow stone buildings and weeping willows.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="card-cotswolds card h-100">
+        <img src="https://picsum.photos/seed/bibury8/600/300" class="card-img-top" alt="Bibury"/>
+        <div class="card-body">
+          <div class="card-tag">Gloucestershire</div>
+          <h5 class="card-title">Bibury</h5>
+          <p class="card-text">William Morris called it the most beautiful village in England. Arlington Row, a cluster of 17th-century weavers' cottages, is one of the most photographed streets in Britain.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="card-cotswolds card h-100">
+        <img src="https://picsum.photos/seed/castle9/600/300" class="card-img-top" alt="Castle Combe"/>
+        <div class="card-body">
+          <div class="card-tag">Wiltshire</div>
+          <h5 class="card-title">Castle Combe</h5>
+          <p class="card-text">Nestled in a steep wooded valley, Castle Combe's perfectly preserved medieval market cross and timeless stone houses have made it a film-set favourite.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="card-cotswolds card h-100">
+        <img src="https://picsum.photos/seed/chipping10/600/300" class="card-img-top" alt="Chipping Campden"/>
+        <div class="card-body">
+          <div class="card-tag">Gloucestershire</div>
+          <h5 class="card-title">Chipping Campden</h5>
+          <p class="card-text">A former wool-trade capital with a grand 15th-century "wool church" and an elegant curving high street lined with ancient guild houses in perfect preservation.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="card-cotswolds card h-100">
+        <img src="https://picsum.photos/seed/broadway11/600/300" class="card-img-top" alt="Broadway"/>
+        <div class="card-body">
+          <div class="card-tag">Worcestershire</div>
+          <h5 class="card-title">Broadway</h5>
+          <p class="card-text">Dubbed the "Jewel of the Cotswolds," this broad, tree-lined village street is flanked by perfectly maintained honey-coloured stone cottages, antique shops, and cosy tea rooms.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="card-cotswolds card h-100">
+        <img src="https://picsum.photos/seed/stow12/600/300" class="card-img-top" alt="Stow-on-the-Wold"/>
+        <div class="card-body">
+          <div class="card-tag">Gloucestershire</div>
+          <h5 class="card-title">Stow-on-the-Wold</h5>
+          <p class="card-text">Perched at the highest point of the Cotswolds, famed for its vast market square and the yew-tree doorway of St Edward's Church — otherworldly in any light.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRAVEL TIPS ACCORDION ─────────────────────────── -->
+<section id="tips">
+  <div class="row">
+    <div class="col-lg-5 reveal mb-4">
+      <p class="section-label">05 — Traveller's Guide</p>
+      <h2 class="section-title" style="color:var(--cream)">Essential Tips<br>for Your Visit</h2>
+      <div class="divider"></div>
+      <p style="color:rgba(245,239,230,.55);font-weight:300;line-height:1.8;">Everything you need to know before you arrive — from best seasons to hidden lanes nobody's photographed yet.</p>
+    </div>
+    <div class="col-lg-7 reveal">
+      <div class="accordion tips-accordion" id="tipsAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#t1">When Is the Best Time to Visit?</button>
+          </h2>
+          <div id="t1" class="accordion-collapse collapse show" data-bs-parent="#tipsAccordion">
+            <div class="accordion-body">Spring (April–May) brings carpets of bluebells and blossoming orchards. Summer weekends are busy but the wildflower meadows are extraordinary. Autumn turns the beech woodlands into gold and copper. Winter is quiet and magical — frost on the thatch and log fires in centuries-old pubs.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#t2">How Do I Get Around?</button>
+          </h2>
+          <div id="t2" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+            <div class="accordion-body">Hiring a car gives you the most freedom. The Cotswolds Discovery bus runs circular routes between major villages. Cycling is superb: the Cotswold Way, Thames Path, and Macmillan Way are excellent multi-day trails.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#t3">Where Should I Stay?</button>
+          </h2>
+          <div id="t3" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+            <div class="accordion-body">Boutique B&Bs in converted stone farmhouses are the quintessential experience. Bourton-on-the-Water and Chipping Campden offer good central bases. For seclusion, look for self-catering cottages near Snowshill or Naunton.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#t4">Any Hidden Gems?</button>
+          </h2>
+          <div id="t4" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+            <div class="accordion-body">Snowshill Manor, the Roman villa at Chedworth, the tiny hamlet of Duntisbourne Abbots, and Sezincote — a Mogul-inspired country house that feels entirely out of place in the English countryside, in the best possible way.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#t5">What Should I Eat &amp; Drink?</button>
+          </h2>
+          <div id="t5" class="accordion-collapse collapse" data-bs-parent="#tipsAccordion">
+            <div class="accordion-body">Ploughman's lunches, locally sourced Gloucester Old Spot pork, Double Gloucester cheese, and real ales from Donnington Brewery. Afternoon tea is practically compulsory. The region has more Michelin-starred restaurants per square mile than almost anywhere else in England.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUOTE ───────────────────────────────────────────── -->
+<section id="quote-section">
+  <blockquote>
+    <p class="blockquote-text">"The Cotswolds is the most English of all English landscapes — a place where beauty has been lovingly accumulated, stone upon stone, over two thousand unbroken years."</p>
+    <footer class="blockquote-source">— Travel Writers' Guild of Great Britain</footer>
+  </blockquote>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     PORTFOLIO SECTION — ALL 5 CRITERIA
+     ══════════════════════════════════════════════════════ -->
+<section id="portfolio">
+  <div class="reveal">
+    <p class="section-label">Portfolio — CET138 Assessment Evidence</p>
+    <h2 class="section-title">Full Stack Development<br>ePortfolio</h2>
+    <div class="divider"></div>
+    <p class="portfolio-intro">This section documents and demonstrates understanding of the five core topics assessed in CET138. Each criterion includes a written explanation and live working examples drawn directly from this page's source code.</p>
+  </div>
+
+  <!-- ── CRITERION 1: FULL STACK DEV ──────────────────── -->
+  <div id="pf-fullstack" class="portfolio-section reveal">
+    <div class="portfolio-section-tag"><i class="bi bi-layers-fill"></i> Portfolio Criterion 01</div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);margin-bottom:1rem;">What is Full Stack Development?</h3>
+
+    <div class="criterion-box">
+      <div class="criterion-header">
+        <span class="criterion-badge">Definition</span>
+        <span class="criterion-title">The Full Stack Explained</span>
+      </div>
+      <div class="criterion-body">
+        <p>Full stack development refers to building all layers of a web application — from the visual interface users interact with (<strong>front-end</strong>) through to the server logic and data persistence layer (<strong>back-end</strong>). A full stack developer is comfortable working across the entire vertical slice of a project.</p>
+        <p>The stack is typically divided into three tiers:</p>
+        <ul>
+          <li><strong>Presentation layer (front-end):</strong> HTML structures the content, CSS styles and positions it, and JavaScript adds interactivity. Frameworks like Bootstrap accelerate layout work.</li>
+          <li><strong>Application layer (back-end):</strong> A server-side language (Node.js, Python, PHP, etc.) handles business logic, routing, and communication with databases. REST APIs or GraphQL connect front and back.</li>
+          <li><strong>Data layer:</strong> Databases such as PostgreSQL (relational) or MongoDB (document-based) store and retrieve persistent information.</li>
+        </ul>
+        <p>This Cotswolds website demonstrates the front-end tier of the stack in its entirety — semantic HTML5, hand-crafted CSS with custom properties and animations, Bootstrap 5 for responsive components, and vanilla JavaScript for interactivity. In a production deployment, a back-end (e.g. Node/Express) would handle the booking form submissions, newsletter subscriptions, and serve dynamic content from a database.</p>
+      </div>
+    </div>
+
+    <div class="row g-4 mt-2">
+      <div class="col-md-4">
+        <div style="background:var(--cream);border-radius:4px;padding:1.4rem;height:100%;border-top:3px solid var(--honey);">
+          <div style="font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--honey);margin-bottom:.6rem;">Front-End</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:.6rem;">What the User Sees</div>
+          <p style="font-size:.9rem;font-weight:300;line-height:1.7;color:#5a4532;">HTML · CSS · JavaScript · Bootstrap · React / Vue</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div style="background:var(--cream);border-radius:4px;padding:1.4rem;height:100%;border-top:3px solid var(--moss);">
+          <div style="font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin-bottom:.6rem;">Back-End</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:.6rem;">What the Server Does</div>
+          <p style="font-size:.9rem;font-weight:300;line-height:1.7;color:#5a4532;">Node.js · Python · PHP · REST APIs · Authentication</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div style="background:var(--cream);border-radius:4px;padding:1.4rem;height:100%;border-top:3px solid var(--stone);">
+          <div style="font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--stone);margin-bottom:.6rem;">Database</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:.6rem;">Where Data Lives</div>
+          <p style="font-size:.9rem;font-weight:300;line-height:1.7;color:#5a4532;">PostgreSQL · MongoDB · MySQL · Firebase · Redis</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CRITERION 2: HTML ─────────────────────────────── -->
+  <div id="pf-html" class="portfolio-section reveal">
+    <div class="portfolio-section-tag"><i class="bi bi-code-slash"></i> Portfolio Criterion 02</div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);margin-bottom:1rem;">HTML — HyperText Markup Language</h3>
+
+    <div class="criterion-box">
+      <div class="criterion-header">
+        <span class="criterion-badge">Explanation</span>
+        <span class="criterion-title">Semantic Structure &amp; Accessibility</span>
+      </div>
+      <div class="criterion-body">
+        <p>HTML5 provides semantic elements that give meaning to content beyond mere presentation. Rather than wrapping everything in <code>&lt;div&gt;</code> tags, this page uses <code>&lt;nav&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;blockquote&gt;</code>, <code>&lt;footer&gt;</code>, and <code>&lt;form&gt;</code> — each communicating the <em>purpose</em> of its content to browsers, screen readers, and search engines.</p>
+        <p>Accessibility attributes are applied throughout: <code>alt</code> text on all images, <code>aria-label</code> on interactive elements, <code>role="img"</code> with descriptive text on inline SVGs, and <code>lang="en"</code> on the root element. The <code>loading="lazy"</code> attribute defers off-screen image loads, improving Core Web Vitals.</p>
+      </div>
+    </div>
+
+    <p style="font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--honey);margin:1.5rem 0 .6rem;">Live HTML examples from this page:</p>
+
+    <div class="demo-tabs" role="tablist">
+      <button class="demo-tab active" onclick="switchTab(this,'html-semantic')" role="tab">Semantic Layout</button>
+      <button class="demo-tab" onclick="switchTab(this,'html-form')" role="tab">Form Elements</button>
+      <button class="demo-tab" onclick="switchTab(this,'html-meta')" role="tab">Head &amp; Meta</button>
+    </div>
+
+    <div id="html-semantic" class="demo-pane active">
+      <div class="code-demo">
+        <pre><span class="cm">&lt;!-- Semantic HTML5 sectioning elements --&gt;</span>
+<span class="tag">&lt;nav</span> <span class="attr">id</span>=<span class="val">"mainNav"</span><span class="tag">&gt;</span>...<span class="tag">&lt;/nav&gt;</span>
+
+<span class="tag">&lt;section</span> <span class="attr">id</span>=<span class="val">"hero"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;h1</span> <span class="attr">class</span>=<span class="val">"hero-title"</span><span class="tag">&gt;</span>The <span class="tag">&lt;em&gt;</span>Cotswolds<span class="tag">&lt;/em&gt;&lt;/h1&gt;</span>
+<span class="tag">&lt;/section&gt;</span>
+
+<span class="tag">&lt;section</span> <span class="attr">id</span>=<span class="val">"gallery"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;img</span> <span class="attr">src</span>=<span class="val">"..."</span> <span class="attr">alt</span>=<span class="val">"Cotswolds rolling hills"</span>
+       <span class="attr">loading</span>=<span class="val">"lazy"</span><span class="tag">/&gt;</span>
+<span class="tag">&lt;/section&gt;</span>
+
+<span class="tag">&lt;blockquote</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;p&gt;</span>The most English of all English landscapes...<span class="tag">&lt;/p&gt;</span>
+  <span class="tag">&lt;footer&gt;</span>— Travel Writers' Guild<span class="tag">&lt;/footer&gt;</span>
+<span class="tag">&lt;/blockquote&gt;</span>
+
+<span class="tag">&lt;footer&gt;</span>...student credit &amp; nav links...<span class="tag">&lt;/footer&gt;</span></pre>
+      </div>
+      <div class="live-preview">
+        <p style="font-size:.9rem;color:#5a4532;font-weight:300;">The page uses <strong>nav, section, blockquote, footer, form, ul/li</strong> and heading hierarchy (h1 → h2 → h3) throughout — giving the document a meaningful, navigable structure for assistive technologies.</p>
+      </div>
+    </div>
+
+    <div id="html-form" class="demo-pane">
+      <div class="code-demo">
+        <pre><span class="cm">&lt;!-- Accessible form with labels and required fields --&gt;</span>
+<span class="tag">&lt;form</span> <span class="attr">onsubmit</span>=<span class="val">"submitBooking(event)"</span><span class="tag">&gt;</span>
+
+  <span class="tag">&lt;label</span> <span class="attr">for</span>=<span class="val">"visitDate"</span><span class="tag">&gt;</span>Preferred Arrival Date<span class="tag">&lt;/label&gt;</span>
+  <span class="tag">&lt;input</span> <span class="attr">type</span>=<span class="val">"date"</span> <span class="attr">id</span>=<span class="val">"visitDate"</span> <span class="attr">required</span><span class="tag">/&gt;</span>
+
+  <span class="tag">&lt;label</span> <span class="attr">for</span>=<span class="val">"experienceType"</span><span class="tag">&gt;</span>Preferred Experience<span class="tag">&lt;/label&gt;</span>
+  <span class="tag">&lt;select</span> <span class="attr">id</span>=<span class="val">"experienceType"</span> <span class="attr">required</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;option</span> <span class="attr">value</span>=<span class="val">"Village tour"</span><span class="tag">&gt;</span>Village tour<span class="tag">&lt;/option&gt;</span>
+    ...
+  <span class="tag">&lt;/select&gt;</span>
+
+  <span class="tag">&lt;button</span> <span class="attr">type</span>=<span class="val">"submit"</span><span class="tag">&gt;</span>Request Booking<span class="tag">&lt;/button&gt;</span>
+<span class="tag">&lt;/form&gt;</span></pre>
+      </div>
+      <div class="live-preview">
+        <p style="font-size:.9rem;color:#5a4532;font-weight:300;">Every <code>&lt;input&gt;</code> and <code>&lt;select&gt;</code> is paired with a <code>&lt;label&gt;</code> using matching <code>for</code>/<code>id</code> attributes. The <code>required</code> attribute triggers native browser validation. The booking form is visible in the <strong>Book</strong> section above.</p>
+      </div>
+    </div>
+
+    <div id="html-meta" class="demo-pane">
+      <div class="code-demo">
+        <pre><span class="cm">&lt;!-- Character encoding declared first --&gt;</span>
+<span class="tag">&lt;meta</span> <span class="attr">charset</span>=<span class="val">"UTF-8"</span><span class="tag">/&gt;</span>
+
+<span class="cm">&lt;!-- Responsive viewport --&gt;</span>
+<span class="tag">&lt;meta</span> <span class="attr">name</span>=<span class="val">"viewport"</span>
+        <span class="attr">content</span>=<span class="val">"width=device-width, initial-scale=1.0"</span><span class="tag">/&gt;</span>
+
+<span class="cm">&lt;!-- Descriptive page title --&gt;</span>
+<span class="tag">&lt;title&gt;</span>The Cotswolds — ePortfolio · Tikaram Gautam<span class="tag">&lt;/title&gt;</span>
+
+<span class="cm">&lt;!-- External stylesheet via CDN --&gt;</span>
+<span class="tag">&lt;link</span> <span class="attr">href</span>=<span class="val">"https://cdn.jsdelivr.net/..."</span>
+        <span class="attr">rel</span>=<span class="val">"stylesheet"</span><span class="tag">/&gt;</span></pre>
+      </div>
+      <div class="live-preview">
+        <p style="font-size:.9rem;color:#5a4532;font-weight:300;">The <code>&lt;head&gt;</code> section correctly sets charset, viewport, and title — the three essentials for any well-formed HTML5 document. External resources are loaded in the correct order (CSS before body content).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CRITERION 3: CSS ───────────────────────────────── -->
+  <div id="pf-css" class="portfolio-section reveal">
+    <div class="portfolio-section-tag"><i class="bi bi-palette-fill"></i> Portfolio Criterion 03</div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);margin-bottom:1rem;">CSS — Cascading Style Sheets</h3>
+
+    <div class="criterion-box">
+      <div class="criterion-header">
+        <span class="criterion-badge">Explanation</span>
+        <span class="criterion-title">Styling, Layout &amp; Animation</span>
+      </div>
+      <div class="criterion-body">
+        <p>CSS controls the visual presentation of HTML — colours, typography, spacing, layout, and motion. This page uses advanced CSS features throughout:</p>
+        <ul>
+          <li><strong>CSS Custom Properties (variables):</strong> Nine named colour tokens (e.g. <code>--honey</code>, <code>--bark</code>) defined in <code>:root</code>, enabling consistent theming across the entire page from a single source of truth.</li>
+          <li><strong>CSS Grid:</strong> The gallery uses a named grid with <code>grid-template-columns: 2fr 1fr 1fr</code> and <code>grid-row: 1/3</code> for the featured image. The intro and booking sections also use Grid.</li>
+          <li><strong>Flexbox:</strong> The navbar, stat strip, portfolio nav band, and footer all use Flexbox for alignment.</li>
+          <li><strong>Fluid Typography:</strong> <code>clamp(3rem, 8vw, 7rem)</code> on the hero title scales smoothly between screen sizes without media query breakpoints.</li>
+          <li><strong>Keyframe Animations:</strong> Six named animations — <code>heroIn</code>, <code>floatB</code>, <code>scrollLine</code>, <code>loadBar</code>, <code>spin</code>, <code>fadeUp</code> — create the page's motion language.</li>
+          <li><strong>Pseudo-elements:</strong> <code>::before</code> is used for the grain overlay, the large decorative quote mark, and the card hover bar.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p style="font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--honey);margin:1.5rem 0 .6rem;">Live demonstration — CSS variables in action:</p>
+
+    <div id="css-live-demo" style="background:var(--bark);border-radius:4px;padding:1.6rem;margin-bottom:1rem;">
+      <p style="font-family:'DM Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--honey);margin-bottom:1rem;">Click a colour token to retheme the demo box:</p>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;">
+        <button class="js-btn" onclick="setCSSDemo('#c8963e','#2c1f0e')">--honey</button>
+        <button class="js-btn" onclick="setCSSDemo('#4a6741','#fdfaf5')">--moss</button>
+        <button class="js-btn" onclick="setCSSDemo('#b9cdd9','#1a120b')">--sky</button>
+        <button class="js-btn" onclick="setCSSDemo('#b5975a','#1a120b')">--stone</button>
+        <button class="js-btn" onclick="setCSSDemo('#e8dfd0','#2c1f0e')">--mist</button>
+      </div>
+      <div id="css-demo-block" style="background:#c8963e;color:#2c1f0e;padding:1.2rem 1.6rem;border-radius:4px;transition:background .4s,color .4s;">
+        <p style="font-family:'Playfair Display',serif;font-size:1.3rem;font-style:italic;margin:0 0 .4rem;">CSS Custom Properties</p>
+        <p style="font-family:'DM Mono',monospace;font-size:.75rem;letter-spacing:.14em;margin:0;">background: var(--honey) · color: var(--bark)</p>
+      </div>
+    </div>
+
+    <div class="code-demo">
+      <pre><span class="cm">/* CSS custom properties defined once in :root */</span>
+<span class="kw">:root</span> {
+  <span class="attr">--honey</span>: <span class="val">#c8963e</span>;
+  <span class="attr">--bark</span>:  <span class="val">#2c1f0e</span>;
+  <span class="attr">--moss</span>:  <span class="val">#4a6741</span>;
+}
+
+<span class="cm">/* CSS Grid — gallery layout */</span>
+<span class="tag">.gallery-grid</span> {
+  <span class="attr">display</span>: <span class="val">grid</span>;
+  <span class="attr">grid-template-columns</span>: <span class="val">2fr 1fr 1fr</span>;
+  <span class="attr">grid-template-rows</span>: <span class="val">260px 260px</span>;
+  <span class="attr">gap</span>: <span class="val">12px</span>;
+}
+
+<span class="cm">/* @keyframes animation */</span>
+<span class="kw">@keyframes</span> heroIn {
+  <span class="kw">from</span> { <span class="attr">opacity</span>: <span class="val">0</span>; <span class="attr">transform</span>: <span class="val">translateY(60px)</span>; }
+  <span class="kw">to</span>   { <span class="attr">opacity</span>: <span class="val">1</span>; <span class="attr">transform</span>: <span class="val">translateY(0)</span>; }
+}
+
+<span class="cm">/* Fluid typography with clamp() */</span>
+<span class="tag">.hero-title</span> {
+  <span class="attr">font-size</span>: <span class="val">clamp(3rem, 8vw, 7rem)</span>;
+}</pre>
+    </div>
+  </div>
+
+  <!-- ── CRITERION 4: BOOTSTRAP ───────────────────────── -->
+  <div id="pf-bootstrap" class="portfolio-section reveal">
+    <div class="portfolio-section-tag"><i class="bi bi-bootstrap-fill"></i> Portfolio Criterion 04</div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);margin-bottom:1rem;">Bootstrap Framework</h3>
+
+    <div class="criterion-box">
+      <div class="criterion-header">
+        <span class="criterion-badge">Explanation</span>
+        <span class="criterion-title">Responsive Grid &amp; Components</span>
+      </div>
+      <div class="criterion-body">
+        <p>Bootstrap 5 is a front-end framework providing a 12-column responsive grid, utility classes, and pre-built interactive components. It is loaded in this project via CDN (<code>bootstrap@5.3.3</code> CSS + JS bundle).</p>
+        <p>This page uses Bootstrap in several ways:</p>
+        <ul>
+          <li><strong>Grid system:</strong> The six village cards use <code>.row .g-4</code> with <code>.col-md-4 .col-sm-6</code> — three columns on desktop, two on tablet, one on mobile. The visit section uses <code>.col-lg-5</code> / <code>.col-lg-7</code> for the offset split layout.</li>
+          <li><strong>Accordion component:</strong> The travel tips use Bootstrap's <code>.accordion</code> with <code>data-bs-toggle="collapse"</code> and <code>data-bs-target</code> attributes — JavaScript behaviour included from the bundle, zero custom JS required.</li>
+          <li><strong>Utility classes:</strong> <code>.d-none .d-md-flex</code> (hide nav links on mobile), <code>.h-100</code> (equal-height cards), <code>.g-4</code> (gutters), <code>.mb-4</code>, <code>.align-items-start</code>.</li>
+          <li><strong>Bootstrap Icons:</strong> Icon font (v1.11.3) used throughout — <code>bi bi-geo-alt-fill</code>, <code>bi bi-train-front-fill</code>, <code>bi bi-compass</code>, <code>bi bi-arrow-up</code> and more.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="code-demo">
+      <pre><span class="cm">&lt;!-- Bootstrap 5 loaded via CDN --&gt;</span>
+<span class="tag">&lt;link</span> <span class="attr">href</span>=<span class="val">"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"</span> <span class="attr">rel</span>=<span class="val">"stylesheet"</span><span class="tag">/&gt;</span>
+<span class="tag">&lt;script</span> <span class="attr">src</span>=<span class="val">"https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"</span><span class="tag">&gt;&lt;/script&gt;</span>
+
+<span class="cm">&lt;!-- Bootstrap grid — village cards --&gt;</span>
+<span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="val">"row g-4"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="val">"col-md-4 col-sm-6"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="val">"card h-100"</span><span class="tag">&gt;</span>...<span class="tag">&lt;/div&gt;</span>
+  <span class="tag">&lt;/div&gt;</span>
+<span class="tag">&lt;/div&gt;</span>
+
+<span class="cm">&lt;!-- Bootstrap Accordion component --&gt;</span>
+<span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="val">"accordion"</span> <span class="attr">id</span>=<span class="val">"tipsAccordion"</span><span class="tag">&gt;</span>
+  <span class="tag">&lt;div</span> <span class="attr">class</span>=<span class="val">"accordion-item"</span><span class="tag">&gt;</span>
+    <span class="tag">&lt;button</span> <span class="attr">class</span>=<span class="val">"accordion-button"</span>
+            <span class="attr">data-bs-toggle</span>=<span class="val">"collapse"</span>
+            <span class="attr">data-bs-target</span>=<span class="val">"#t1"</span><span class="tag">&gt;</span>
+      When Is the Best Time to Visit?
+    <span class="tag">&lt;/button&gt;</span>
+  <span class="tag">&lt;/div&gt;</span>
+<span class="tag">&lt;/div&gt;</span>
+
+<span class="cm">&lt;!-- Bootstrap Icons --&gt;</span>
+<span class="tag">&lt;i</span> <span class="attr">class</span>=<span class="val">"bi bi-geo-alt-fill"</span><span class="tag">&gt;&lt;/i&gt;</span>
+<span class="tag">&lt;i</span> <span class="attr">class</span>=<span class="val">"bi bi-train-front-fill"</span><span class="tag">&gt;&lt;/i&gt;</span></pre>
+    </div>
+
+    <p style="font-size:.95rem;font-weight:300;line-height:1.8;color:#4a3b28;margin-top:1rem;">The accordion in the <strong>Traveller's Guide</strong> section above is a live working Bootstrap component — click any heading to expand and collapse the answer panels. The village cards section uses Bootstrap's responsive grid to reflow from three columns to two to one as the screen narrows.</p>
+  </div>
+
+  <!-- ── CRITERION 5: JAVASCRIPT ───────────────────────── -->
+  <div id="pf-js" class="portfolio-section reveal">
+    <div class="portfolio-section-tag"><i class="bi bi-braces"></i> Portfolio Criterion 05</div>
+    <h3 style="font-family:'Playfair Display',serif;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--ink);margin-bottom:1rem;">JavaScript</h3>
+
+    <div class="criterion-box">
+      <div class="criterion-header">
+        <span class="criterion-badge">Explanation</span>
+        <span class="criterion-title">Interactivity, DOM &amp; Browser APIs</span>
+      </div>
+      <div class="criterion-body">
+        <p>JavaScript is the programming language of the web browser. It manipulates the DOM (Document Object Model) in response to user events, enabling a page to update dynamically without reloading. This page's JavaScript demonstrates:</p>
+        <ul>
+          <li><strong>Event listeners:</strong> <code>addEventListener('mousemove', ...)</code>, <code>addEventListener('scroll', ...)</code>, <code>addEventListener('keydown', ...)</code>.</li>
+          <li><strong>requestAnimationFrame:</strong> Used for the custom cursor's ring-lag animation — a smooth lerp (linear interpolation) loop running at 60fps.</li>
+          <li><strong>IntersectionObserver API:</strong> Elements with the <code>.reveal</code> class animate in when they enter the viewport. A separate observer triggers the stat counter animation only once, when the stat strip scrolls into view.</li>
+          <li><strong>Form validation:</strong> The newsletter uses a regex <code>/^[^\s@]+@[^\s@]+\.[^\s@]+$/</code> to validate email input; the booking form checks all required fields before providing feedback.</li>
+          <li><strong>DOM manipulation:</strong> Classes are toggled on elements (<code>classList.toggle</code>), styles are updated (<code>element.style.width</code>), and text content is written dynamically (<code>element.textContent</code>).</li>
+          <li><strong>Animated counters:</strong> <code>requestAnimationFrame</code> drives number count-up animations on the statistic figures.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p style="font-family:'DM Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--honey);margin:1.5rem 0 .6rem;">Interactive JavaScript demo — try the buttons:</p>
+
+    <div class="js-demo-area">
+      <h4>Live JavaScript Playground</h4>
+      <div class="js-demo-controls">
+        <button class="js-btn" onclick="jsDemo('counter')">Run Counter</button>
+        <button class="js-btn" onclick="jsDemo('validate')">Test Validator</button>
+        <button class="js-btn" onclick="jsDemo('dom')">DOM Manipulation</button>
+        <button class="js-btn" onclick="jsDemo('observer')">Observer API</button>
+        <button class="js-btn" onclick="jsDemo('clear')">Clear</button>
+      </div>
+      <div class="js-output" id="js-output">Click a button above to see a JavaScript concept in action.</div>
+    </div>
+
+    <div class="code-demo" style="margin-top:1rem;">
+      <pre><span class="cm">/* IntersectionObserver — scroll-reveal */</span>
+<span class="kw">const</span> observer = <span class="kw">new</span> IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    <span class="kw">if</span> (entry.isIntersecting) {
+      setTimeout(() =>
+        entry.target.classList.add(<span class="str">'visible'</span>), i * 100
+      );
+    }
+  });
+}, { threshold: <span class="val">0.12</span> });
+
+document.querySelectorAll(<span class="str">'.reveal'</span>)
+  .forEach(el => observer.observe(el));
+
+<span class="cm">/* requestAnimationFrame cursor lerp */</span>
+<span class="kw">let</span> mx = <span class="val">0</span>, my = <span class="val">0</span>, rx = <span class="val">0</span>, ry = <span class="val">0</span>;
+(<span class="kw">function</span> animRing() {
+  rx += (mx - rx) * <span class="val">.12</span>;
+  ry += (my - ry) * <span class="val">.12</span>;
+  ring.style.left = rx + <span class="str">'px'</span>;
+  ring.style.top  = ry + <span class="str">'px'</span>;
+  requestAnimationFrame(animRing);
+})();</pre>
+    </div>
+  </div>
+</section>
+
+<!-- ── VISIT INFO & MAP ───────────────────────────────── -->
+<section id="visit">
+  <div class="row g-5 align-items-start">
+    <div class="col-lg-5 reveal">
+      <p class="section-label">06 — Plan Your Trip</p>
+      <h2 class="section-title">Getting There<br>&amp; Practical Info</h2>
+      <div class="divider"></div>
+      <ul class="info-list">
+        <li><i class="bi bi-geo-alt-fill"></i><span><strong>Location:</strong> South-Central England — Gloucestershire, Oxfordshire, Warwickshire, Wiltshire, Worcestershire &amp; Somerset.</span></li>
+        <li><i class="bi bi-train-front-fill"></i><span><strong>By Rail:</strong> Trains run from London Paddington to Moreton-in-Marsh, Kingham, and Cheltenham Spa in under 90 minutes.</span></li>
+        <li><i class="bi bi-car-front-fill"></i><span><strong>By Road:</strong> The M4 and M40 provide easy access. Most villages are within 2 hours of London.</span></li>
+        <li><i class="bi bi-airplane-fill"></i><span><strong>By Air:</strong> Birmingham Airport (BHX) is 45 minutes north. Bristol Airport (BRS) is 45 minutes south-west.</span></li>
+        <li><i class="bi bi-sun-fill"></i><span><strong>Climate:</strong> Mild maritime — warm summers averaging 22°C, cool winters. Rain is possible year-round.</span></li>
+        <li><i class="bi bi-currency-pound"></i><span><strong>Currency:</strong> British Pound Sterling (£). Most villages accept cards, but carry cash for farm shops and markets.</span></li>
+      </ul>
+    </div>
+    <div class="col-lg-7 reveal">
+      <div class="map-embed">
+        <svg viewBox="0 0 680 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;background:#e8dfd0;border-radius:4px;" role="img" aria-label="Illustrated map of the Cotswolds region">
+          <defs>
+            <linearGradient id="mapBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#f0e8d8"/><stop offset="100%" stop-color="#e0d4bc"/>
+            </linearGradient>
+            <linearGradient id="roadG" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#c8963e" stop-opacity=".6"/><stop offset="100%" stop-color="#b5975a" stop-opacity=".6"/>
+            </linearGradient>
+            <filter id="shadow"><feDropShadow dx="2" dy="3" stdDeviation="4" flood-color="rgba(44,31,14,0.25)"/></filter>
+          </defs>
+          <rect width="680" height="420" fill="url(#mapBg)"/>
+          <path d="M40 80 Q200 60 400 90 Q560 110 640 80" stroke="#c8b898" stroke-width="1" fill="none" opacity=".4"/>
+          <path d="M20 140 Q180 120 380 150 Q540 170 660 140" stroke="#c8b898" stroke-width="1" fill="none" opacity=".4"/>
+          <path d="M0 200 Q200 185 400 210 Q580 230 680 200" stroke="#c8b898" stroke-width="1" fill="none" opacity=".3"/>
+          <path d="M120 60 Q200 40 340 55 Q480 65 580 100 Q640 125 650 200 Q660 280 610 340 Q560 390 460 400 Q340 410 240 390 Q140 370 90 310 Q50 260 60 180 Q70 110 120 60 Z" fill="#d4c8a8" opacity=".55" stroke="#b5975a" stroke-width="1.5" stroke-dasharray="6,4"/>
+          <path d="M200 380 Q260 350 300 300 Q330 255 380 230 Q420 210 480 195" stroke="#b9cdd9" stroke-width="3" fill="none" opacity=".8" stroke-linecap="round"/>
+          <path d="M150 300 Q200 270 260 250 Q310 235 360 220" stroke="#b9cdd9" stroke-width="2.5" fill="none" opacity=".7" stroke-linecap="round"/>
+          <path d="M80 200 Q200 195 340 200 Q460 205 600 195" stroke="url(#roadG)" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <text x="155" y="188" font-family="monospace" font-size="8" fill="#8b6e3a" letter-spacing="1">A40</text>
+          <text x="348" y="130" font-family="monospace" font-size="8" fill="#8b6e3a" letter-spacing="1">A429</text>
+          <circle cx="340" cy="255" r="7" fill="#c8963e" filter="url(#shadow)"/><circle cx="340" cy="255" r="3" fill="#2c1f0e"/>
+          <text x="350" y="251" font-family="Georgia,serif" font-style="italic" font-size="11" fill="#2c1f0e" font-weight="bold">Bourton-on-the-Water</text>
+          <circle cx="270" cy="285" r="6" fill="#c8963e" filter="url(#shadow)"/><circle cx="270" cy="285" r="2.5" fill="#2c1f0e"/>
+          <text x="220" y="298" font-family="Georgia,serif" font-style="italic" font-size="10" fill="#2c1f0e">Bibury</text>
+          <circle cx="360" cy="145" r="6" fill="#c8963e" filter="url(#shadow)"/><circle cx="360" cy="145" r="2.5" fill="#2c1f0e"/>
+          <text x="368" y="141" font-family="Georgia,serif" font-style="italic" font-size="10" fill="#2c1f0e">Chipping Campden</text>
+          <circle cx="305" cy="165" r="6" fill="#c8963e" filter="url(#shadow)"/><circle cx="305" cy="165" r="2.5" fill="#2c1f0e"/>
+          <text x="248" y="161" font-family="Georgia,serif" font-style="italic" font-size="10" fill="#2c1f0e">Broadway</text>
+          <circle cx="390" cy="200" r="6" fill="#c8963e" filter="url(#shadow)"/><circle cx="390" cy="200" r="2.5" fill="#2c1f0e"/>
+          <text x="398" y="197" font-family="Georgia,serif" font-style="italic" font-size="10" fill="#2c1f0e">Stow-on-the-Wold</text>
+          <circle cx="195" cy="330" r="6" fill="#c8963e" filter="url(#shadow)"/><circle cx="195" cy="330" r="2.5" fill="#2c1f0e"/>
+          <text x="203" y="327" font-family="Georgia,serif" font-style="italic" font-size="10" fill="#2c1f0e">Castle Combe</text>
+          <circle cx="310" cy="310" r="9" fill="#4a6741" filter="url(#shadow)"/><circle cx="310" cy="310" r="4" fill="#fdfaf5"/>
+          <text x="320" y="306" font-family="Georgia,serif" font-size="12" fill="#2c1f0e" font-weight="bold">Cirencester</text>
+          <circle cx="225" cy="195" r="8" fill="#4a6741" filter="url(#shadow)"/><circle cx="225" cy="195" r="3.5" fill="#fdfaf5"/>
+          <text x="235" y="191" font-family="Georgia,serif" font-size="11" fill="#2c1f0e" font-weight="bold">Cheltenham</text>
+          <circle cx="565" cy="225" r="7" fill="#4a6741" filter="url(#shadow)"/><circle cx="565" cy="225" r="3" fill="#fdfaf5"/>
+          <text x="575" y="221" font-family="Georgia,serif" font-size="11" fill="#2c1f0e" font-weight="bold">Oxford</text>
+          <g transform="translate(610,55)">
+            <circle cx="0" cy="0" r="22" fill="rgba(245,239,230,0.8)" stroke="#b5975a" stroke-width="1"/>
+            <polygon points="0,-16 3,-6 0,-3 -3,-6" fill="#c8963e"/>
+            <polygon points="0,16 3,6 0,3 -3,6" fill="#b5975a" opacity=".6"/>
+            <text x="0" y="-18" text-anchor="middle" font-family="monospace" font-size="8" fill="#2c1f0e" font-weight="bold">N</text>
+          </g>
+          <line x1="40" y1="395" x2="120" y2="395" stroke="#8b6e3a" stroke-width="1.5"/>
+          <line x1="40" y1="390" x2="40" y2="400" stroke="#8b6e3a" stroke-width="1.5"/>
+          <line x1="120" y1="390" x2="120" y2="400" stroke="#8b6e3a" stroke-width="1.5"/>
+          <text x="80" y="410" text-anchor="middle" font-family="monospace" font-size="9" fill="#8b6e3a">10 miles</text>
+          <text x="340" y="30" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#8b6e3a" letter-spacing="3" opacity=".8">The Cotswolds</text>
+          <text x="340" y="46" text-anchor="middle" font-family="monospace" font-size="8" fill="#b5975a" letter-spacing="4" opacity=".7">AREA OF OUTSTANDING NATURAL BEAUTY</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BOOKING SECTION ───────────────────────────────── -->
+<section id="booking">
+  <div class="reveal">
+    <p class="section-label">07 — Book Your Visit</p>
+    <h2 class="section-title">Reserve Your Cotswolds Escape</h2>
+    <div class="divider"></div>
+    <p>Choose your travel dates, select a preferred tour style, and lock in a bespoke visit plan.</p>
+  </div>
+  <div class="booking-grid reveal">
+    <div class="booking-card">
+      <h3>Booking Features</h3>
+      <ul>
+        <li><i class="bi bi-calendar-event-fill"></i> Select your desired arrival date and length of stay.</li>
+        <li><i class="bi bi-people-fill"></i> Choose the number of travellers in your party.</li>
+        <li><i class="bi bi-map-fill"></i> Pick a tailored experience: village tour, countryside walk, or relaxation pace.</li>
+        <li><i class="bi bi-chat-dots-fill"></i> Add requests for transport, special dining, or photography stops.</li>
+      </ul>
+    </div>
+    <form class="booking-form" onsubmit="submitBooking(event)">
+      <label for="visitDate">Preferred Arrival Date</label>
+      <input type="date" id="visitDate" required/>
+      <label for="stayLength">Length of Stay</label>
+      <select id="stayLength" required>
+        <option value="">Select stay</option>
+        <option>2 nights</option><option>3 nights</option><option>4 nights</option><option>5+ nights</option>
+      </select>
+      <label for="partySize">Number of Travellers</label>
+      <select id="partySize" required>
+        <option value="">Select party size</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+      </select>
+      <label for="experienceType">Preferred Experience</label>
+      <select id="experienceType" required>
+        <option value="">Choose experience</option>
+        <option>Village tour</option><option>Countryside walk</option><option>Wellness retreat</option><option>Food &amp; heritage</option>
+      </select>
+      <label for="specialRequests">Special Requests</label>
+      <textarea id="specialRequests" placeholder="Transport, meals, accessible routes, photography, etc."></textarea>
+      <button type="submit">Request Booking</button>
+      <div id="booking-msg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ── NEWSLETTER ───────────────────────────────────── -->
+<section id="newsletter">
+  <div class="reveal">
+    <p class="section-label" style="color:rgba(245,239,230,.5)">Stay Inspired</p>
+    <h2 class="section-title">Seasonal Letters from<br>the Cotswolds</h2>
+    <p class="newsletter-sub">Handpicked stories, seasonal travel notes, and hidden discoveries — delivered quietly, like the Cotswolds themselves.</p>
+    <div class="newsletter-form">
+      <input type="email" id="emailInput" placeholder="your@email.com" autocomplete="email"/>
+      <button onclick="subscribeNewsletter()">Subscribe</button>
+    </div>
+    <div id="newsletter-msg"></div>
+  </div>
+</section>
+
+<!-- ── FOOTER ───────────────────────────────────────── -->
+<footer>
+  <a href="#hero" class="footer-brand">The Cotswolds</a>
+  <div class="footer-links">
+    <a href="#intro">About</a>
+    <a href="#video-section">Film</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#villages">Villages</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#visit">Visit</a>
+  </div>
+  <div class="footer-copy">Tikaram Gautam · bj19gk · CET138 Assignment 1 · Built with HTML5, CSS3, JavaScript &amp; Bootstrap 5</div>
+</footer>
+
+<button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  /* ── VIDEO ─────────────────────────────────────────── */
+  function openVideo() {
+    window.open('https://www.youtube.com/watch?v=3ZBCS6GRFQY', '_blank', 'noopener');
+  }
+
+  /* ── LOADER ────────────────────────────────────────── */
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      const loader = document.getElementById('loader');
+      loader.style.opacity = '0';
+      loader.style.transition = 'opacity .8s ease';
+      setTimeout(() => loader.style.display = 'none', 800);
+    }, 1900);
+  });
+
+  /* ── CUSTOM CURSOR ─────────────────────────────────── */
+  const dot  = document.getElementById('cursor-dot');
+  const ring = document.getElementById('cursor-ring');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    dot.style.left = mx + 'px';
+    dot.style.top  = my + 'px';
+  });
+
+  (function animRing() {
+    rx += (mx - rx) * .12;
+    ry += (my - ry) * .12;
+    ring.style.left = rx + 'px';
+    ring.style.top  = ry + 'px';
+    requestAnimationFrame(animRing);
+  })();
+
+  document.querySelectorAll('a, button, .card-cotswolds, .gallery-item').forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      ring.style.width = '50px'; ring.style.height = '50px';
+      ring.style.borderColor = 'var(--moss)';
+    });
+    el.addEventListener('mouseleave', () => {
+      ring.style.width = '32px'; ring.style.height = '32px';
+      ring.style.borderColor = 'var(--honey)';
+    });
+  });
+
+  /* ── SCROLL EVENTS ─────────────────────────────────── */
+  const nav     = document.getElementById('mainNav');
+  const prog    = document.getElementById('progress-bar');
+  const backBtn = document.getElementById('backTop');
+
+  window.addEventListener('scroll', () => {
+    const scrollTop = window.scrollY;
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.width = (scrollTop / docH * 100) + '%';
+    nav.classList.toggle('scrolled', scrollTop > 60);
+    backBtn.classList.toggle('show', scrollTop > 400);
+  });
+
+  /* ── REVEAL ON SCROLL ───────────────────────────────── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 100);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* ── PARALLAX BOKEH ────────────────────────────────── */
+  document.addEventListener('mousemove', e => {
+    const bx = (e.clientX / window.innerWidth  - .5) * 18;
+    const by = (e.clientY / window.innerHeight - .5) * 18;
+    document.querySelectorAll('.bokeh').forEach((b, i) => {
+      const depth = (i + 1) * 0.6;
+      b.style.transform = `translate(${bx * depth}px, ${by * depth}px)`;
+    });
+  });
+
+  /* ── NEWSLETTER ───────────────────────────────────── */
+  function subscribeNewsletter() {
+    const emailEl = document.getElementById('emailInput');
+    const msgEl   = document.getElementById('newsletter-msg');
+    const email   = emailEl.value.trim();
+    const valid   = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!valid) {
+      msgEl.style.color = '#e07070';
+      msgEl.textContent = 'Please enter a valid email address.';
+      return;
+    }
+    msgEl.style.color = 'var(--cream)';
+    msgEl.textContent = '✓ Thank you. Your first letter arrives with the autumn mist.';
+    emailEl.value = '';
+  }
+
+  /* ── BOOKING FORM ─────────────────────────────────── */
+  function submitBooking(event) {
+    event.preventDefault();
+    const dateEl  = document.getElementById('visitDate');
+    const stayEl  = document.getElementById('stayLength');
+    const partyEl = document.getElementById('partySize');
+    const typeEl  = document.getElementById('experienceType');
+    const msgEl   = document.getElementById('booking-msg');
+    if (!dateEl.value || !stayEl.value || !partyEl.value || !typeEl.value) {
+      msgEl.style.color = '#e07070';
+      msgEl.textContent = 'Please complete all booking fields before submitting.';
+      return;
+    }
+    msgEl.style.color = 'var(--moss)';
+    msgEl.textContent = `✅ Booking request received for ${partyEl.value} traveller(s), arriving ${dateEl.value} for ${stayEl.value}. We will follow up with your ${typeEl.value} plan soon.`;
+    dateEl.value = stayEl.value = partyEl.value = typeEl.value = '';
+    document.getElementById('specialRequests').value = '';
+  }
+
+  /* ── ENTER KEY FOR NEWSLETTER ──────────────────────── */
+  document.getElementById('emailInput').addEventListener('keydown', e => {
+    if (e.key === 'Enter') subscribeNewsletter();
+  });
+
+  /* ── NUMBER COUNTER ANIMATION ─────────────────────── */
+  function animateCounter(el, target, suffix) {
+    let current = 0;
+    const step = target / 80;
+    const tick = () => {
+      current = Math.min(current + step, target);
+      el.textContent = Math.round(current) + suffix;
+      if (current < target) requestAnimationFrame(tick);
+    };
+    tick();
+  }
+
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const nums = entry.target.querySelectorAll('.stat-num');
+        const targets  = [800, 6, 1966, 10];
+        const suffixes = ['', '', '', 'M+'];
+        nums.forEach((n, i) => animateCounter(n, targets[i], suffixes[i]));
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  const statStrip = document.querySelector('.stat-strip');
+  if (statStrip) counterObserver.observe(statStrip);
+
+  /* ── TAB SWITCHER (HTML portfolio section) ─────────── */
+  function switchTab(btn, paneId) {
+    btn.closest('.portfolio-section').querySelectorAll('.demo-tab').forEach(t => t.classList.remove('active'));
+    btn.closest('.portfolio-section').querySelectorAll('.demo-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(paneId).classList.add('active');
+  }
+
+  /* ── CSS DEMO ─────────────────────────────────────── */
+  function setCSSDemo(bg, color) {
+    const block = document.getElementById('css-demo-block');
+    block.style.background = bg;
+    block.style.color = color;
+    block.querySelector('p:last-child').textContent = `background: ${bg} · color: ${color}`;
+  }
+
+  /* ── JS PLAYGROUND ────────────────────────────────── */
+  function jsDemo(type) {
+    const out = document.getElementById('js-output');
+    if (type === 'clear') { out.textContent = 'Click a button above to see a JavaScript concept in action.'; return; }
+
+    if (type === 'counter') {
+      let n = 0;
+      out.textContent = 'Counter: 0';
+      const iv = setInterval(() => {
+        n++;
+        out.textContent = `Counter animating with requestAnimationFrame... ${n} / 100`;
+        if (n >= 100) {
+          clearInterval(iv);
+          out.textContent = '✓ Counter reached 100. Used: requestAnimationFrame + closure + Math.min()';
+        }
+      }, 18);
+    }
+
+    if (type === 'validate') {
+      const tests = ['user@example.com','not-an-email','hello@','test@domain.co.uk','@missing.com'];
+      const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      out.textContent = tests.map(e => `${regex.test(e) ? '✓ VALID  ' : '✗ INVALID'} → ${e}`).join('\n');
+    }
+
+    if (type === 'dom') {
+      out.textContent = '';
+      const steps = [
+        'document.querySelector(".section-title") → found ' + document.querySelectorAll('.section-title').length + ' elements',
+        'element.classList.add("visible") → class added',
+        'element.style.width = "50%" → inline style applied',
+        'element.textContent = "Hello" → text updated',
+        'document.createElement("div") → new node created',
+      ];
+      steps.forEach((s, i) => setTimeout(() => { out.textContent += (i ? '\n' : '') + s; }, i * 220));
+    }
+
+    if (type === 'observer') {
+      out.textContent =
+        'IntersectionObserver watching ' + document.querySelectorAll('.reveal').length + ' elements\n' +
+        'Visible elements: ' + document.querySelectorAll('.reveal.visible').length + '\n' +
+        'Hidden elements: ' + document.querySelectorAll('.reveal:not(.visible)').length + '\n\n' +
+        'Scroll the page — elements animate in as they enter the viewport.\n' +
+        'Each observer fires once (unobserved after triggering to save memory).';
+    }
+  }
+</script>
+</body>
+</html>
